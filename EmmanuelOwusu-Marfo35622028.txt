@@ -1,6 +1,6 @@
 Name: Emmanuel Nkunim Amoah Owusu-Marfo
 ID: 35622028
-COHORT: 
+COHORT: B
 
 Question 1
 
